@@ -1,7 +1,30 @@
 {
   "name": "keyflow",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "Local-first touch-typing tutor web app with guided lessons, adaptive practice, and progress analytics.",
+  "author": "mamoonk",
+  "license": "MIT",
+  "homepage": "https://github.com/mamoonk/typefast",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mamoonk/typefast.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mamoonk/typefast/issues"
+  },
+  "keywords": [
+    "typing",
+    "touch-typing",
+    "typing-tutor",
+    "typing-practice",
+    "react",
+    "vite",
+    "typescript",
+    "local-first",
+    "dexie",
+    "education"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
